@@ -1,92 +1,72 @@
-<!-- 用 Visual Studio Code 编译 -->
-# Hello everyone! this is Jobs 👋
-## I am a professional iOS Developer.
+# <a href="https://jobskits.github.io/"><img src="./Assets/Logo.svg" width="28" alt="JobsKits"></a> Hi, I’m Jobs 👋
 
-<br>![avatar](/认清形势放弃幻想.jpg)</br>
+[![基础工程](./Assets/Base.svg)](https://jobskits.github.io/#base) [![产品组件](./Assets/Products.svg)](https://jobskits.github.io/#products) [![开发工具](./Assets/Tools.svg)](https://jobskits.github.io/#tools) [![技术笔记](./Assets/Docs.svg)](https://jobskits.github.io/JobsDocs/)
 
-<!-- 🎖徽章图标🎖 -->
-<a href="https://arbeitnow.com/?utm_source=awesome-github-profile-readme">
-<img src="https://img.shields.io/static/v1?label=&labelColor=505050&message=arbeitnow&color=%230076D6&style=flat&logo=google-chrome&logoColor=%230076D6" alt="website"/>
-<img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome Badge"/>
-<img src="http://hits.dwyl.com/abhisheknaiidu/awesome-github-profile-readme.svg" 
-      alt="Hits Badge"/>
-<img src="https://img.shields.io/static/v1?label=%F0%9F%8C%9F&message=If%20Useful&style=style=flat&color=BC4E99" 
-      alt="Star Badge"/>
-</a>
-<a href="https://discord.gg/XTW52Kt">
-    <img src="https://img.shields.io/discord/733027681184251937.svg?style=flat&label=Join%20Community&color=7289DA" 
-          alt="Join Community Badge"/>
-</a>
-<a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme/stargazers">
-  <img src="https://img.shields.io/github/stars/abhisheknaiidu/awesome-github-profile-readme" 
-        alt="Stars Badge"/>
-</a>
-<a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme/network/members">
-  <img src="https://img.shields.io/github/forks/abhisheknaiidu/awesome-github-profile-readme" 
-        alt="Forks Badge"/>
-</a>
-<a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme/pulls">
-  <img src="https://img.shields.io/github/issues-pr/abhisheknaiidu/awesome-github-profile-readme" 
-        alt="Pull Requests Badge"/>
-</a>
-<a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme/issues">
-  <img src="https://img.shields.io/github/issues/abhisheknaiidu/awesome-github-profile-readme"
-        alt="Issues Badge"/>
-</a>
-<a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme/graphs/contributors">
-  <img alt="GitHub contributors" 
-        src="https://img.shields.io/github/contributors/abhisheknaiidu/awesome-github-profile-readme?color=2b9348">
-</a>
-<a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme/blob/master/LICENSE">
-  <img src="https://img.shields.io/github/license/abhisheknaiidu/awesome-github-profile-readme?color=2b9348"
-        alt="License Badge"/>
-</a> 
-<!-- 📈图表📈 -->
-<summary><b>🔎 Github Profile Details</b></summary>
+![Jobs出品，必属精品](https://picsum.photos/1500/400)
 
-<p align="left">
-  <!-- 图表①-->
-<img src="https://github-readme-stats.vercel.app/api?username=295060456&show_icons=true&icon_color=0366d6&text_color=24292e&bg_color=ffffff&hide_title=true"/><br />
-</p>
+<!-- jobs-toc:start -->
+<!-- jobs-toc:source {"v":2,"token":"[toc]"} -->
+<details>
+<summary>📚 目录（点击展开 / 收起）</summary>
 
-<p align="left">
-  <!-- 图表②-->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=295060456&theme=github_dark"
-     alt="295060456"/><br />
-</p>
+- [🔥 前言](#%E5%89%8D%E8%A8%80)
+- [一、跨端九宫格](#grid)
+- [二、聊天与离线存储](#products)
+- [三、我的开发工具箱](#tools)
 
-<p align="left">
-  <!-- 图表③-->
-<img src="https://github-readme-stats.vercel.app/api?username=295060456&hide_border=true&count_private=true&show_icons=true&theme=radical"
-     alt="295060456"/><br />
-</p>
+</details>
+<!-- jobs-toc:end -->
 
-<p align="left">
-  <!-- 图表④-->
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=295060456&show_icons=true&locale=en&layout=compact&hide_border=true&theme=radical"
-     alt="295060456"/><br />
-</p>
+---
 
-<p align="left">
-  <!-- 图表⑤-->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=295060456&theme=black-ice&hide_border=true&stroke=0000&background=0D1117&ring=e05397&fire=e05397&currStreakLabel=e05397" 
-     alt="295060456" /><br />
-</p>
+## 🔥 <span id="前言">前言</span>
 
-<summary><b>📊 Github Contribution Graph</b></summary>
-<p align="center">
-  <a href="https://github.com/295060456">
-    <img src="https://activity-graph.herokuapp.com/graph?username=295060456&bg_color=0D1117&color=e05397&line=e05397&point=FFFFFF&hide_border=true&"
-          alt="Jobs Activity Graph"/>
-  </a>
-</p>
+> 当前总行数：31（有效行，不计空行、以 # 开头的行和代码围栏行，代码正文计入）
 
-<summary><b>🏆 Github Achievements</b></summary>
-<p align="left">
-  <a href="https://github.com/295060456">
-    <img src="https://github-profile-trophy.vercel.app/?username=295060456&margin-w=5&theme=radical" 
-          alt="Jobs Github Achievements" />
-  </a>
-</p>
+<a href="https://jobskits.github.io/"><img align="right" width="34%" src="./Assets/Island.png" alt="打开 JobsKits 互动小岛"></a>
 
+我是一名 [**iOS**](https://developer.apple.com/ios/) 开发者，在 [**JobsKits**](https://github.com/JobsKits) 分享我的代码。
 
+我喜欢把同一个交互放到不同平台上各做一遍。拿照片九宫格来说，拖走正中间的一张，后面的照片要依次补位，末尾还得给「＋」留个位置。
+
+**[去我的小岛逛逛 ↗](https://jobskits.github.io/)**
+
+在岛上，点显示器看基础工程，点咖啡杯看产品，点键盘找工具，点书本读笔记。也可以按 `/` 搜索项目。
+
+<br clear="right">
+
+## 一、<span id="grid">跨端九宫格</span> <a href="#前言">🔼</a> <a href="#🔚">🔽</a>
+
+> 在 [JobsBaseConfig](https://github.com/JobsKits/JobsBaseConfig) 的示例中搜索「九宫格」，进入编辑模式，试试长按换位和拖动删除。
+
+| 工程 | 源码导读 |
+| --- | --- |
+| [**OC**](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html) | 对照[主工程](https://github.com/JobsKits/JobsOCBaseConfigDemo/blob/main/Libs/OCBaseConfig/JobsMixFunc/JobsMediaGrid/Core/JobsOCMediaGridView/JobsOCMediaGridView.m)和[本地 Pod](https://github.com/JobsKits/JobsOCBaseConfigDemo/blob/byPods/JobsByPods/JobsMediaGrid@Pods/Core/JobsOCMediaGridView/JobsOCMediaGridView.m)，看同一个控件如何拆出来复用。 |
+| <u>[**Swift**](https://www.swift.org/)</u> | [拖动手势](https://github.com/JobsKits/JobsSwiftBaseConfigDemo/blob/main/JobsByPods/JobsMediaGrid@Pods/Core/JobsMediaGridView.swift)怎样区分换位、删除和取消？ |
+| [**SwiftUI**](https://developer.apple.com/xcode/swiftui/) | [桥接代码](https://github.com/JobsKits/JobsSwiftUIBaseConfigDemo/blob/main/JobsByPods/JobsSwiftUIMediaGrid@Pods/Core/JobsSwiftUIMediaGrid/JobsSwiftUIMediaGrid.swift)怎样复用 [**UIKit**](https://developer.apple.com/documentation/uikit) 控件，把新顺序写回页面？ |
+| [**Flutter**](https://flutter.dev/) | 删除一张照片后，[网格组件](https://github.com/JobsKits/JobsFlutterBaseConfigDemo/blob/main/JobsByPubs/JobsMediaGridByPub/lib/src/jobs_media_grid_view.dart)怎样让后面的照片依次补位？ |
+
+## 二、<span id="products">聊天与离线存储</span> <a href="#前言">🔼</a> <a href="#🔚">🔽</a>
+
+- **[JobsIM](https://github.com/JobsKits/JobsIM)** 是完整的聊天应用，支持私聊、群聊、文件传输和音视频通话。[浏览产品](https://jobskits.github.io/JobsIM/)
+- **[JobsIMKits](https://github.com/JobsKits/JobsIMKits)** 把私聊和聊天室接入已有应用。[查看接入方式](https://jobskits.github.io/JobsIMKits/)
+- **[JobsMobileDB](https://github.com/JobsKits/JobsMobileDB)** 在本地保存消息和回执，断网后仍能读取聊天记录。[查看存储方案](https://jobskits.github.io/JobsMobileDB/)
+
+## 三、<span id="tools">我的开发工具箱</span> <a href="#前言">🔼</a> <a href="#🔚">🔽</a>
+
+- **换电脑**时，先按系统[选择开发工具](https://github.com/JobsKits/JobsConfigOS/tree/main/🆕新系统配置)，再用 [JobsMacEnvVarConfigs](https://github.com/JobsKits/JobsMacEnvVarConfigs) 恢复常用路径、别名和命令。
+- **接手工程**时，从 [SourceTree 仓库菜单](https://github.com/JobsKits/SourceTree.sh) 同步子模块，或用 [OS@Extension](https://github.com/JobsKits/JobsGenesis/tree/main/OS@Extension) 在文件夹上右键启动项目。
+- **联调接口**时，用 [JobsPythonTools](https://github.com/JobsKits/JobsPythonTools) 模拟响应，也能在局域网里给手机传文件。
+
+[更多工具](https://github.com/JobsKits/JobsGenesis) · [技术笔记](https://jobskits.github.io/JobsDocs/) · [全部仓库](https://github.com/JobsKits?tab=repositories)
+
+<details>
+<summary><img src="./icon.png" width="18" alt=""> 认清形势，放弃幻想</summary>
+
+![认清形势，放弃幻想](./认清形势放弃幻想.jpg)
+
+本页的[图标和插图](./Assets/)沿用 [JobsKits 官网](https://github.com/JobsKits/JobsKits.github.io/tree/main/官网)的小岛主题。[目录工具](./.jobs-markdown-toc/README.md)在整份暂存 `README.md` 时生成折叠目录。
+
+</details>
+
+<a id="🔚" href="#前言">我是有底线的➤点我回到首页</a>

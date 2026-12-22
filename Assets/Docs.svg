@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="40" viewBox="0 0 136 40">
+  <title>技术笔记</title>
+  <rect x=".5" y=".5" width="135" height="39" rx="8" fill="#111b30" stroke="#31405b"/>
+  <g transform="translate(11 8)" shape-rendering="crispEdges">
+    <path fill="#58aaff" d="M2 1h20v9H3v2H1V3h1z"/>
+    <path fill="#2771c7" d="M1 8h21v3H1z"/>
+    <path fill="#62efbf" d="M4 12h19v10H4v-1H2v-7h2z"/>
+    <path fill="#ecf6ff" d="M5 4h17v4H5zm1 11h17v4H6z"/>
+    <path fill="#ffac5e" d="M15 4h4v9h-2v-2h-2z"/>
+  </g>
+  <text x="44" y="25.5" fill="#f3f6ff" font-family="system-ui, sans-serif" font-weight="600" font-size="15">技术笔记</text>
+  <path d="M113 24l9-9m-8 0h8v8" fill="none" stroke="#62efbf" stroke-width="1.6"/>
+</svg>

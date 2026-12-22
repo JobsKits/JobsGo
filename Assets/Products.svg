@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="40" viewBox="0 0 136 40">
+  <title>产品组件</title>
+  <rect x=".5" y=".5" width="135" height="39" rx="8" fill="#111b30" stroke="#31405b"/>
+  <g transform="translate(11 8)" shape-rendering="crispEdges">
+    <path fill="#ffcc75" d="M2 9h17v2h4v7h-5v2h-2v2H5v-2H2zm17 4v3h2v-3z" fill-rule="evenodd"/>
+    <path fill="#f77c47" d="M2 11h16v7h-2v2H4v-2H2z"/>
+    <path fill="#fff0c5" d="M5 1h2v3H6v3H4V4h1zm7 0h2v3h-1v3h-2V4h1zM5 12h2v5H5z"/>
+  </g>
+  <text x="44" y="25.5" fill="#f3f6ff" font-family="system-ui, sans-serif" font-weight="600" font-size="15">产品组件</text>
+  <path d="M113 24l9-9m-8 0h8v8" fill="none" stroke="#62efbf" stroke-width="1.6"/>
+</svg>
